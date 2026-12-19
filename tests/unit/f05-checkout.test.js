@@ -1,0 +1,87 @@
+// Jest runs this file inside the pinned SauceDemo source checkout.
+import React from "react";
+import { fireEvent, render, screen } from "@testing-library/react";
+jest.mock("../utils/withRouter", () => ({
+  withRouter: (Component) => {
+    Component.WrappedComponent = Component;
+    return Component;
+  },
+}));
+import * as Credentials from "../utils/Credentials";
+import { ROUTES } from "../utils/Constants";
+import CheckOutStepOne from "../pages/CheckOutStepOne";
+
+afterEach(() => jest.restoreAllMocks());
+
+function renderCheckout() {
+  const history = { push: jest.fn() };
+  const view = render(
+    <CheckOutStepOne.WrappedComponent history={history} />,
+  );
+  return { ...view, history };
+}
+
+function fill(input, value) {
+  fireEvent.change(input, { target: { value } });
+}
+
+test("UT-F05-001 standard user submits three distinct fields", () => {
+  jest.spyOn(Credentials, "isProblemUser").mockReturnValue(false);
+  jest.spyOn(Credentials, "isErrorUser").mockReturnValue(false);
+  const { history } = renderCheckout();
+  fill(screen.getByPlaceholderText("First Name"), "Tam");
+  fill(screen.getByPlaceholderText("Last Name"), "Tester");
+  fill(screen.getByPlaceholderText("Zip/Postal Code"), "700000");
+  fireEvent.click(screen.getByTestId("continue"));
+
+  expect(history.push).toHaveBeenCalledWith(ROUTES.CHECKOUT_STEP_TWO, {
+    state: { firstName: "Tam", lastName: "Tester", postalCode: "700000" },
+  });
+});
+
+test("UT-F05-002 missing First Name reports the first required field", () => {
+  jest.spyOn(Credentials, "isProblemUser").mockReturnValue(false);
+  jest.spyOn(Credentials, "isErrorUser").mockReturnValue(false);
+  const { history } = renderCheckout();
+  fill(screen.getByPlaceholderText("Last Name"), "Tester");
+  fill(screen.getByPlaceholderText("Zip/Postal Code"), "700000");
+  fireEvent.click(screen.getByTestId("continue"));
+
+  expect(screen.getByRole("alert")).toHaveTextContent("First Name is required");
+  expect(history.push).not.toHaveBeenCalled();
+});
+
+test("UT-F05-003 missing Postal Code is rejected", () => {
+  jest.spyOn(Credentials, "isProblemUser").mockReturnValue(false);
+  jest.spyOn(Credentials, "isErrorUser").mockReturnValue(false);
+  const { history } = renderCheckout();
+  fill(screen.getByPlaceholderText("First Name"), "Tam");
+  fill(screen.getByPlaceholderText("Last Name"), "Tester");
+  fireEvent.click(screen.getByTestId("continue"));
+
+  expect(screen.getByRole("alert")).toHaveTextContent("Postal Code is required");
+  expect(history.push).not.toHaveBeenCalled();
+});
+
+test("UT-F05-004 problem_user keeps First Name and Last Name independent", () => {
+  jest.spyOn(Credentials, "isProblemUser").mockReturnValue(true);
+  jest.spyOn(Credentials, "isErrorUser").mockReturnValue(false);
+  renderCheckout();
+  const firstName = screen.getByPlaceholderText("First Name");
+  const lastName = screen.getByPlaceholderText("Last Name");
+  fill(firstName, "Tam");
+  fill(lastName, "Tester");
+
+  expect(firstName).toHaveValue("Tam");
+  expect(lastName).toHaveValue("Tester");
+});
+
+test("UT-F05-005 error_user can enter Last Name without a runtime exception", () => {
+  jest.spyOn(Credentials, "isProblemUser").mockReturnValue(false);
+  jest.spyOn(Credentials, "isErrorUser").mockReturnValue(true);
+  renderCheckout();
+  const lastName = screen.getByPlaceholderText("Last Name");
+
+  expect(() => fill(lastName, "Tester")).not.toThrow();
+  expect(lastName).toHaveValue("Tester");
+});
