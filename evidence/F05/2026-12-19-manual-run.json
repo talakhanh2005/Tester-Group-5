@@ -1,145 +1,142 @@
-{
-    "value":  [
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/checkout-step-one.html",
-                      "actual":  "Hiển thị First Name is required khi để trống toàn bộ trường",
-                      "id":  "TC-F05-001",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/checkout-step-two.html",
-                      "actual":  "Continue mở Checkout: Overview với First Name Tam, Last Name Tester, ZIP 700000",
-                      "id":  "TC-F05-002",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/inventory.html",
-                      "actual":  "Cancel quay về Products; giỏ còn Sauce Labs Backpack",
-                      "id":  "TC-F05-003",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/checkout-step-one.html",
-                      "actual":  "Báo First Name is required khi thiếu First Name",
-                      "id":  "TC-F05-004",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/checkout-step-one.html",
-                      "actual":  "Báo Last Name is required khi thiếu Last Name",
-                      "id":  "TC-F05-005",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/checkout-step-one.html",
-                      "actual":  "Báo Postal Code is required khi thiếu ZIP",
-                      "id":  "TC-F05-006",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/checkout-step-one.html",
-                      "actual":  "Báo First Name is required; ưu tiên kiểm tra First Name",
-                      "id":  "TC-F05-007",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/checkout-step-one.html",
-                      "actual":  "Báo First Name is required khi thiếu First Name và ZIP",
-                      "id":  "TC-F05-008",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/checkout-step-one.html",
-                      "actual":  "Báo Last Name is required khi thiếu Last Name và ZIP",
-                      "id":  "TC-F05-009",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/checkout-step-one.html",
-                      "actual":  "Đóng cảnh báo; vẫn ở form Checkout: Your Information",
-                      "id":  "TC-F05-010",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/checkout-step-two.html",
-                      "actual":  "Điền đủ dữ liệu sau lỗi; Continue mở Checkout: Overview",
-                      "id":  "TC-F05-011",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/checkout-step-two.html",
-                      "actual":  "ZIP 700000 được chấp nhận; mở Checkout: Overview",
-                      "id":  "TC-F05-012",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/checkout-step-two.html",
-                      "actual":  "ZIP A1B 2C3 được chấp nhận; mở Checkout: Overview",
-                      "id":  "TC-F05-013",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/checkout-step-two.html",
-                      "actual":  "ZIP 01234 được chấp nhận; mở Checkout: Overview",
-                      "id":  "TC-F05-014",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Fail",
-                      "url":  "https://www.saucedemo.com/checkout-step-one.html",
-                      "actual":  "problem_user: nhập Last Name làm ghi đè First Name và để Last Name trống; không mở được Overview (BUG-F05-001)",
-                      "id":  "TC-F05-015",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Fail",
-                      "url":  "https://www.saucedemo.com/checkout-step-one.html",
-                      "actual":  "problem_user: Continue giữ ở form và báo Last Name is required do lỗi ánh xạ trường (BUG-F05-001)",
-                      "id":  "TC-F05-016",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/checkout-step-one.html",
-                      "actual":  "Sau lỗi Last Name, First Name và ZIP vẫn giữ; báo Last Name is required",
-                      "id":  "TC-F05-017",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/checkout-step-two.html",
-                      "actual":  "Điều hướng bàn phím qua các trường và Continue bằng Enter; mở Overview",
-                      "id":  "TC-F05-018",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/cart.html",
-                      "actual":  "Cancel quay về Your Cart; Backpack vẫn còn trong giỏ",
-                      "id":  "TC-F05-019",
-                      "screenshot":  null
-                  },
-                  {
-                      "status":  "Pass",
-                      "url":  "https://www.saucedemo.com/checkout-step-one.html",
-                      "actual":  "Mở lại checkout sau Cancel; First Name, Last Name và ZIP được xóa",
-                      "id":  "TC-F05-020",
-                      "screenshot":  null
-                  }
-              ],
-    "Count":  20
-}
+[
+  {
+    "id": "TC-F05-001",
+    "status": "Pass",
+    "actual": "First Name is required when all fields are blank",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-002",
+    "status": "Pass",
+    "actual": "Continue opens Checkout: Overview with Tam / Tester / 700000",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-003",
+    "status": "Pass",
+    "actual": "Cancel returns to Products; Sauce Labs Backpack remains in cart",
+    "url": "https://www.saucedemo.com/inventory.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-004",
+    "status": "Pass",
+    "actual": "First Name is required when First Name is missing",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-005",
+    "status": "Pass",
+    "actual": "Last Name is required when Last Name is missing",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-006",
+    "status": "Pass",
+    "actual": "Postal Code is required when ZIP is missing",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-007",
+    "status": "Pass",
+    "actual": "First Name is required when First and Last Name are blank",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-008",
+    "status": "Pass",
+    "actual": "First Name is required when First Name and ZIP are blank",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-009",
+    "status": "Pass",
+    "actual": "Last Name is required when Last Name and ZIP are blank",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-010",
+    "status": "Pass",
+    "actual": "Dismiss validation error; remain on Checkout: Your Information",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-011",
+    "status": "Pass",
+    "actual": "After filling required fields, Continue opens Overview",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-012",
+    "status": "Pass",
+    "actual": "ZIP 700000 accepted; Checkout: Overview opens",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-013",
+    "status": "Pass",
+    "actual": "ZIP A1B 2C3 accepted; Checkout: Overview opens",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-014",
+    "status": "Pass",
+    "actual": "ZIP 01234 accepted; Checkout: Overview opens",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-015",
+    "status": "Fail",
+    "actual": "problem_user: Last Name input overwrites First Name and leaves Last Name blank; see BUG-F05-001",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-016",
+    "status": "Fail",
+    "actual": "problem_user: Continue stays on form and reports Last Name is required; see BUG-F05-001",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-017",
+    "status": "Pass",
+    "actual": "After Last Name validation, First Name and ZIP remain; Last Name is required",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-018",
+    "status": "Pass",
+    "actual": "Keyboard navigation and Enter on Continue opens Overview",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-019",
+    "status": "Pass",
+    "actual": "Cancel returns to Your Cart; Backpack remains",
+    "url": "https://www.saucedemo.com/cart.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-020",
+    "status": "Pass",
+    "actual": "Reopening checkout after Cancel clears First Name, Last Name, and ZIP",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  }
+]
