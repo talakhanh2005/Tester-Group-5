@@ -24,3 +24,10 @@ Lưu trữ tài liệu và theo dõi tiến độ thực hiện tiểu luận tr
 - Gắn nhãn phù hợp và giao người phụ trách.
 - Cập nhật trạng thái công việc trên GitHub Projects.
 - Khi hoàn thành, chuyển Issue sang Done.
+
+## Kiểm thử F06 — Xem lại và hoàn tất đơn (Khánh)
+
+- [Hướng dẫn chạy và kết quả F06](docs/F06-checkout.md)
+- [Minh chứng 20 ca, 5 unit test và lỗi](evidence/F06/)
+- Ứng dụng kiểm thử: https://www.saucedemo.com/; mã nguồn thật: `saucelabs/sample-app-web` tại `ffc18c02fd8c676509f036844e6d51efe84a2b40`.
+- Hai kịch bản hồi quy UI tương ứng `TC-F06-001` và `TC-F06-018`; năm unit test mang mã `UT-F06-001` đến `UT-F06-005`.

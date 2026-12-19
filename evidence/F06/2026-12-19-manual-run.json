@@ -1,0 +1,142 @@
+[
+  {
+    "id": "TC-F06-001",
+    "status": "Pass",
+    "actual": "Sauce Labs Backpack",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": "/Users/hathaikhanh/.codex/worktrees/f06-checkout-khanh/Tester-Group-5/evidence/F06/TC-F06-001/TC-F06-001_PASS_20261219_1542.png"
+  },
+  {
+    "id": "TC-F06-002",
+    "status": "Pass",
+    "actual": "Sauce Labs Backpack, Sauce Labs Bike Light",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F06-003",
+    "status": "Pass",
+    "actual": "QTY 1",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F06-004",
+    "status": "Pass",
+    "actual": "Item total: $39.98",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F06-005",
+    "status": "Pass",
+    "actual": "Tax: $2.40",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F06-006",
+    "status": "Pass",
+    "actual": "Total: $43.18",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F06-007",
+    "status": "Pass",
+    "actual": "Item total: $0 | Tax: $0.00 | Total: $0.00",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F06-008",
+    "status": "Pass",
+    "actual": "Payment Information: SauceCard #31337",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F06-009",
+    "status": "Pass",
+    "actual": "Shipping Information: Free Pony Express Delivery!",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F06-010",
+    "status": "Pass",
+    "actual": "https://www.saucedemo.com/inventory.html",
+    "url": "https://www.saucedemo.com/inventory.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F06-011",
+    "status": "Pass",
+    "actual": "Giỏ vẫn có 1 sản phẩm",
+    "url": "https://www.saucedemo.com/inventory.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F06-012",
+    "status": "Pass",
+    "actual": "https://www.saucedemo.com/checkout-complete.html",
+    "url": "https://www.saucedemo.com/checkout-complete.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F06-013",
+    "status": "Pass",
+    "actual": "Giỏ trống sau khi Back Home",
+    "url": "https://www.saucedemo.com/inventory.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F06-014",
+    "status": "Pass",
+    "actual": "Thank you for your order!",
+    "url": "https://www.saucedemo.com/checkout-complete.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F06-015",
+    "status": "Pass",
+    "actual": "https://www.saucedemo.com/inventory.html",
+    "url": "https://www.saucedemo.com/inventory.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F06-016",
+    "status": "Pass",
+    "actual": "Nút Generate PDF order hiển thị",
+    "url": "https://www.saucedemo.com/checkout-complete.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F06-017",
+    "status": "Pass",
+    "actual": "swag-labs-order-2026-12-19_08-42-59.pdf; Order Receipt",
+    "url": "https://www.saucedemo.com/checkout-complete.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F06-018",
+    "status": "Fail",
+    "actual": "Item total: $59.98",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": "/Users/hathaikhanh/.codex/worktrees/f06-checkout-khanh/Tester-Group-5/evidence/F06/TC-F06-018/TC-F06-018_FAIL_20261219_1542.png"
+  },
+  {
+    "id": "TC-F06-019",
+    "status": "Fail",
+    "actual": "Giỏ còn 1 sản phẩm",
+    "url": "https://www.saucedemo.com/inventory.html",
+    "screenshot": "/Users/hathaikhanh/.codex/worktrees/f06-checkout-khanh/Tester-Group-5/evidence/F06/TC-F06-019/TC-F06-019_FAIL_20261219_1542.png"
+  },
+  {
+    "id": "TC-F06-020",
+    "status": "Pass",
+    "actual": "swag-labs-order-2026-12-19_08-43-02.pdf; đủ 2 sản phẩm, tổng và người nhận",
+    "url": "https://www.saucedemo.com/checkout-complete.html",
+    "screenshot": null
+  }
+]

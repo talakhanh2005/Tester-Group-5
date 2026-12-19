@@ -1,0 +1,42 @@
+<!doctype html><meta charset="utf-8"><title>F06 unit test run</title><style>body{font:16px system-ui;margin:32px;background:#f6f8fa;color:#18212b}h1{margin-bottom:5px}.summary{font-size:20px;margin-bottom:24px}.pass,.fail{background:white;border:1px solid #ddd;border-left:6px solid #238636;padding:12px 20px;margin-bottom:12px;border-radius:6px}.fail{border-left-color:#d1242f}h2{font-size:17px}pre{white-space:pre-wrap;font:13px ui-monospace,monospace;background:#fff4f4;padding:16px}</style><h1>F06 — Jest unit test result</h1><div class="summary">3 passed · 2 failed · source ffc18c02fd8c676509f036844e6d51efe84a2b40</div><section class="pass"><h2>UT-F06-001 empty cart has zero subtotal, tax and total — PASSED</h2></section><section class="pass"><h2>UT-F06-002 one backpack has 8% tax rounded to cents — PASSED</h2></section><section class="pass"><h2>UT-F06-003 two different items add prices before tax — PASSED</h2></section><section class="fail"><h2>UT-F06-004 problem_user order totals still use listed prices — FAILED</h2><pre>Error: expect(received).toEqual(expected) // deep equality
+
+- Expected  - 3
++ Received  + 3
+
+  Object {
+-   &quot;orderGrandTotal&quot;: &quot;32.39&quot;,
+-   &quot;orderTax&quot;: &quot;2.40&quot;,
+-   &quot;orderTotal&quot;: 29.99,
++   &quot;orderGrandTotal&quot;: &quot;64.78&quot;,
++   &quot;orderTax&quot;: &quot;4.80&quot;,
++   &quot;orderTotal&quot;: 59.98,
+  }
+    at Object.toEqual (/private/tmp/sample-app-web-f06/src/course-unit/f06-checkout.test.js:34:61)
+    at Promise.finally.completed (/private/tmp/sample-app-web-f06/node_modules/jest-circus/build/jestAdapterInit.js:1561:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/private/tmp/sample-app-web-f06/node_modules/jest-circus/build/jestAdapterInit.js:1501:10)
+    at _callCircusTest (/private/tmp/sample-app-web-f06/node_modules/jest-circus/build/jestAdapterInit.js:1011:40)
+    at _runTest (/private/tmp/sample-app-web-f06/node_modules/jest-circus/build/jestAdapterInit.js:951:3)
+    at /private/tmp/sample-app-web-f06/node_modules/jest-circus/build/jestAdapterInit.js:853:7
+    at _runTestsForDescribeBlock (/private/tmp/sample-app-web-f06/node_modules/jest-circus/build/jestAdapterInit.js:866:11)
+    at run (/private/tmp/sample-app-web-f06/node_modules/jest-circus/build/jestAdapterInit.js:765:3)
+    at runAndTransformResultsToJestFormat (/private/tmp/sample-app-web-f06/node_modules/jest-circus/build/jestAdapterInit.js:1993:21)
+    at jestAdapter (/private/tmp/sample-app-web-f06/node_modules/jest-circus/build/runner.js:111:19)
+    at runTestInternal (/private/tmp/sample-app-web-f06/node_modules/jest-runner/build/index.js:276:16)
+    at runTest (/private/tmp/sample-app-web-f06/node_modules/jest-runner/build/index.js:344:7)</pre></section><section class="fail"><h2>UT-F06-005 finishing a problem_user order clears the cart — FAILED</h2><pre>Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)
+
+Expected number of calls: 1
+Received number of calls: 0
+    at Object.toHaveBeenCalledTimes (/private/tmp/sample-app-web-f06/src/course-unit/f06-checkout.test.js:52:34)
+    at Promise.finally.completed (/private/tmp/sample-app-web-f06/node_modules/jest-circus/build/jestAdapterInit.js:1561:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/private/tmp/sample-app-web-f06/node_modules/jest-circus/build/jestAdapterInit.js:1501:10)
+    at _callCircusTest (/private/tmp/sample-app-web-f06/node_modules/jest-circus/build/jestAdapterInit.js:1011:40)
+    at _runTest (/private/tmp/sample-app-web-f06/node_modules/jest-circus/build/jestAdapterInit.js:951:3)
+    at /private/tmp/sample-app-web-f06/node_modules/jest-circus/build/jestAdapterInit.js:853:7
+    at _runTestsForDescribeBlock (/private/tmp/sample-app-web-f06/node_modules/jest-circus/build/jestAdapterInit.js:866:11)
+    at run (/private/tmp/sample-app-web-f06/node_modules/jest-circus/build/jestAdapterInit.js:765:3)
+    at runAndTransformResultsToJestFormat (/private/tmp/sample-app-web-f06/node_modules/jest-circus/build/jestAdapterInit.js:1993:21)
+    at jestAdapter (/private/tmp/sample-app-web-f06/node_modules/jest-circus/build/runner.js:111:19)
+    at runTestInternal (/private/tmp/sample-app-web-f06/node_modules/jest-runner/build/index.js:276:16)
+    at runTest (/private/tmp/sample-app-web-f06/node_modules/jest-runner/build/index.js:344:7)</pre></section>
