@@ -100,14 +100,14 @@
   {
     "id": "TC-F05-015",
     "status": "Fail",
-    "actual": "problem_user: Last Name input overwrites First Name and leaves Last Name blank; see BUG-F05-001",
+    "actual": "problem_user: Last Name input overwrites First Name and leaves Last Name blank; duplicate finding, see existing issue #10",
     "url": "https://www.saucedemo.com/checkout-step-one.html",
     "screenshot": null
   },
   {
     "id": "TC-F05-016",
     "status": "Fail",
-    "actual": "problem_user: Continue stays on form and reports Last Name is required; see BUG-F05-001",
+    "actual": "problem_user: Continue stays on form and reports Last Name is required; duplicate finding, see existing issue #10",
     "url": "https://www.saucedemo.com/checkout-step-one.html",
     "screenshot": null
   },

@@ -39,7 +39,8 @@ The UI suite covers `TC-F05-001`, `TC-F05-002`, and `TC-F05-016`. The problem-us
 
 ## Defects
 
-- `BUG-F05-001`: problem_user's Last Name handler writes to First Name; the required Last Name stays empty. Reproduces 3/3. Linked cases: `TC-F05-015`, `TC-F05-016`, `UT-F05-004`.
-- `BUG-F05-002`: error_user's Last Name handler reads `evt.totallyUndefined.value` and throws a TypeError. The unit test asserts the field should accept its value; linked case: `UT-F05-005`. Confirm on SauceDemo before filing a GitHub Issue.
+- `BUG-F05-001`: Checkout accepts whitespace-only values for required fields; exploratory UI run reproduced 2/2. See `evidence/F05/BUG-F05-001.md` and GitHub issue #22.
+- `BUG-F05-002`: error_user's Last Name handler reads `evt.totallyUndefined.value` and throws a TypeError; linked case: `UT-F05-005`. UI confirmation and tracking: GitHub issue #21.
+- The `problem_user` overwrite recorded by `TC-F05-015/016` duplicates existing issues #10/#7; retained as historical evidence and not counted as a separate issue for Tâm.
 
 See [white-box analysis](white-box/F05-handleSubmit.md) for the real function's CFG and V(G).
