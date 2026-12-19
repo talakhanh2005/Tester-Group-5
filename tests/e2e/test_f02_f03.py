@@ -55,7 +55,9 @@ def test_TC_F03_001_open_bike_light_from_name(products: Page) -> None:
     title_link.click()
 
     expect(products).to_have_url(re.compile(r"/inventory-item\.html\?id=0$"))
-    details = products.locator('[data-test="inventory-item"]')
+    expect(products.locator('[data-test="back-to-products"]')).to_be_visible()
+    details = products.locator('[data-test="inventory-item"].inventory_details_container')
+    expect(details).to_be_visible()
     expect(details.locator('[data-test="inventory-item-name"]')).to_have_text(name)
     expect(details.locator('[data-test="inventory-item-price"]')).to_have_text("$9.99")
     expect(details.locator('[data-test="inventory-item-desc"]')).to_have_text(description)
