@@ -37,3 +37,5 @@ python3 -m venv .venv
 ```
 
 Lần chạy cục bộ: `TC-F06-001` Pass, `TC-F06-018` Fail đúng lỗi giá. Workflow `.github/workflows/ci.yml` có hai job unit và UI, lưu báo cáo/trace dưới Actions kể cả khi test fail. CI đỏ do hai lỗi đã xác nhận là kết quả dự kiến cho đến khi mã ứng dụng được sửa.
+
+Lần [Actions trên nhánh F06](https://github.com/talakhanh2005/Tester-Group-5/actions/runs/50466823254) xác nhận cùng kết quả: unit 3 Pass/2 Fail và UI 1 Pass/1 Fail; cả hai job tải báo cáo. Lỗi được ghi tại [BUG-F06-001](https://github.com/talakhanh2005/Tester-Group-5/issues/13) và [BUG-F06-002](https://github.com/talakhanh2005/Tester-Group-5/issues/12). [Pull request #14](https://github.com/talakhanh2005/Tester-Group-5/pull/14) đang chờ đồng đội review.
