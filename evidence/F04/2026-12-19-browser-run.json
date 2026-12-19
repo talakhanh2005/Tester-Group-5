@@ -1,0 +1,1687 @@
+{
+  "metadata": {
+    "date": "2026-12-19 Asia/Saigon",
+    "tester": "Nguyễn Đỗ Thanh Phú (AI-assisted)",
+    "browser": "Brave/Chromium, connected browser",
+    "target": "https://www.saucedemo.com",
+    "sourceReference": "https://github.com/saucelabs/sample-app-web/tree/ffc18c02fd8c676509f036844e6d51efe84a2b40",
+    "method": "Actual DOM observations via browser interactions, chained documented fixture preconditions rather than independent resets; no checkout completion. Unit/auto separate.",
+    "results": {
+      "total": 20,
+      "pass": 17,
+      "fail": 3
+    },
+    "note": "TC-018: exact badge/list mismatch confirmed once; second attempt showed unchanged badge/list. TC-019/020: deliberately faulty demo account, not production defect claims."
+  },
+  "cases": [
+    {
+      "id": "TC-F04-001",
+      "steps": "Phiên standard_user mới; mở Cart",
+      "expected": "Your Cart, không có dòng, badge 0",
+      "state": {
+        "badge": "0",
+        "buttons": [],
+        "items": [],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:35:02.507Z",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-F04-002",
+      "steps": "Nhấn Continue Shopping từ giỏ trống",
+      "expected": "Products, giỏ vẫn 0",
+      "state": {
+        "badge": "0",
+        "buttons": [],
+        "items": [
+          {
+            "button": "add-to-cart-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99"
+          },
+          {
+            "button": "add-to-cart-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99"
+          }
+        ],
+        "title": "Products",
+        "url": "/inventory.html"
+      },
+      "at": "2026-12-19T14:35:09.243Z",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-F04-003",
+      "steps": "Thêm Backpack trên Products",
+      "expected": "Badge 1; nút Backpack Remove",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99"
+          },
+          {
+            "button": "add-to-cart-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99"
+          }
+        ],
+        "title": "Products",
+        "url": "/inventory.html"
+      },
+      "at": "2026-12-19T14:35:10.961Z",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-F04-004",
+      "steps": "Mở Cart sau khi thêm Backpack",
+      "expected": "1 dòng Backpack, 29.99 USD, QTY 1, badge 1",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:35:17.592Z",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-F04-005",
+      "steps": "Quay Products; thêm Bike Light",
+      "expected": "Badge 2; hai sản phẩm có Remove",
+      "state": {
+        "badge": "2",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          },
+          {
+            "button": "remove-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99"
+          },
+          {
+            "button": "add-to-cart-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99"
+          }
+        ],
+        "title": "Products",
+        "url": "/inventory.html"
+      },
+      "at": "2026-12-19T14:35:21.246Z",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-F04-006",
+      "steps": "Mở giỏ có Backpack và Bike Light",
+      "expected": "Hai dòng đúng tên, giá, mỗi QTY 1, badge 2",
+      "state": {
+        "badge": "2",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:35:28.519Z",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-F04-007",
+      "steps": "Reload giỏ 2 món",
+      "expected": "Hai dòng và badge 2 được giữ",
+      "state": {
+        "badge": "2",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:35:35.472Z",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-F04-008",
+      "steps": "Remove Bike Light trong Cart",
+      "expected": "Chỉ Backpack, badge 1",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:35:38.161Z",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-F04-009",
+      "steps": "Continue Shopping với giỏ 1 món",
+      "expected": "Products; Backpack Remove, Bike Light Add, badge 1",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99"
+          },
+          {
+            "button": "add-to-cart-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99"
+          }
+        ],
+        "title": "Products",
+        "url": "/inventory.html"
+      },
+      "at": "2026-12-19T14:35:40.337Z",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-F04-010",
+      "steps": "Thêm lại Bike Light rồi Remove Backpack tại Products",
+      "expected": "Badge 1, Backpack Add, Bike Light Remove",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "add-to-cart-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          },
+          {
+            "button": "remove-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99"
+          },
+          {
+            "button": "add-to-cart-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99"
+          }
+        ],
+        "title": "Products",
+        "url": "/inventory.html"
+      },
+      "at": "2026-12-19T14:35:43.790Z",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-F04-011",
+      "steps": "Mở giỏ sau khi Remove từ Products",
+      "expected": "Chỉ Bike Light với giá $9.99, QTY 1",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:35:46.519Z",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-F04-012",
+      "steps": "Remove món cuối",
+      "expected": "Cart trống, badge 0",
+      "state": {
+        "badge": "0",
+        "buttons": [],
+        "items": [],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:35:48.662Z",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-F04-013",
+      "steps": "Thêm Backpack từ trang chi tiết",
+      "expected": "Badge 1; detail có Remove",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          }
+        ],
+        "url": "/inventory-item.html"
+      },
+      "at": "2026-12-19T14:38:20.402Z",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-F04-014",
+      "steps": "Mở Cart ngay từ trang chi tiết",
+      "expected": "Chỉ Backpack $29.99, QTY 1",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:38:27.405Z",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-F04-015",
+      "steps": "Xóa Backpack rồi thêm lại ở Products; mở Cart",
+      "expected": "Chỉ một dòng Backpack và badge 1",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:38:38.030Z",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-F04-016",
+      "steps": "Thêm đủ 6 sản phẩm khác nhau, mở Cart",
+      "expected": "Đủ 6 dòng, mỗi QTY 1, badge 6; tên và giá đúng",
+      "state": {
+        "badge": "6",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:38:54.979Z",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-F04-017",
+      "steps": "Checkout từ giỏ 6 món",
+      "expected": "Checkout: Your Information và badge 6",
+      "state": {
+        "badge": "6",
+        "buttons": [],
+        "items": [],
+        "title": "Checkout: Your Information",
+        "url": "/checkout-step-one.html"
+      },
+      "at": "2026-12-19T14:38:57.245Z",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-F04-018",
+      "steps": "Trong Cart chứa 6 món, Reset App State rồi đóng menu",
+      "expected": "Giỏ trống ngay, badge 0, không còn dòng",
+      "state": {
+        "badge": "0",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:39:32.839Z",
+      "status": "Fail"
+    },
+    {
+      "id": "TC-F04-019",
+      "steps": "problem_user; Products; giỏ có Backpack, badge 1; Add Fleece Jacket",
+      "expected": "Badge 2 và Fleece Jacket chuyển Remove; Backpack giữ nguyên",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99"
+          },
+          {
+            "button": "add-to-cart-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99"
+          }
+        ],
+        "title": "Products",
+        "url": "/inventory.html"
+      },
+      "at": "2026-12-19T14:40:18.687Z",
+      "note": "Nhãn bước trong log thô gõ nhầm giỏ trống; trước thao tác snapshot cho thấy Backpack đã có và badge 1. Đã hiệu chỉnh tiền điều kiện theo trạng thái thực, không sửa state.",
+      "status": "Fail"
+    },
+    {
+      "id": "TC-F04-020",
+      "steps": "Từ Cart của problem_user, nhấn tên Backpack",
+      "expected": "Mở chi tiết Backpack, đúng tên và $29.99; badge giữ nguyên",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "add-to-cart",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          }
+        ],
+        "url": "/inventory-item.html"
+      },
+      "at": "2026-12-19T14:44:01.712Z",
+      "status": "Fail"
+    }
+  ],
+  "retests": [
+    {
+      "afterReload": {
+        "badge": "0",
+        "buttons": [],
+        "items": [],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      }
+    },
+    {
+      "retest18": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      }
+    },
+    {
+      "before19retest": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99"
+          },
+          {
+            "button": "add-to-cart-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99"
+          }
+        ],
+        "title": "Products",
+        "url": "/inventory.html"
+      }
+    },
+    {
+      "after19retest": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99"
+          },
+          {
+            "button": "add-to-cart-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99"
+          }
+        ],
+        "title": "Products",
+        "url": "/inventory.html"
+      }
+    },
+    {
+      "before20": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      }
+    },
+    {
+      "before20repeat": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      }
+    },
+    {
+      "after20repeat": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "add-to-cart",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          }
+        ],
+        "url": "/inventory-item.html"
+      },
+      "url": "https://www.saucedemo.com/inventory-item.html?id=5"
+    }
+  ],
+  "raw": [
+    {
+      "id": "TC-F04-001",
+      "steps": "Phiên standard_user mới; mở Cart",
+      "expected": "Your Cart, không có dòng, badge 0",
+      "state": {
+        "badge": "0",
+        "buttons": [],
+        "items": [],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:35:02.507Z"
+    },
+    {
+      "id": "TC-F04-002",
+      "steps": "Nhấn Continue Shopping từ giỏ trống",
+      "expected": "Products, giỏ vẫn 0",
+      "state": {
+        "badge": "0",
+        "buttons": [],
+        "items": [
+          {
+            "button": "add-to-cart-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99"
+          },
+          {
+            "button": "add-to-cart-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99"
+          }
+        ],
+        "title": "Products",
+        "url": "/inventory.html"
+      },
+      "at": "2026-12-19T14:35:09.243Z"
+    },
+    {
+      "id": "TC-F04-003",
+      "steps": "Thêm Backpack trên Products",
+      "expected": "Badge 1; nút Backpack Remove",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99"
+          },
+          {
+            "button": "add-to-cart-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99"
+          }
+        ],
+        "title": "Products",
+        "url": "/inventory.html"
+      },
+      "at": "2026-12-19T14:35:10.961Z"
+    },
+    {
+      "id": "TC-F04-004",
+      "steps": "Mở Cart sau khi thêm Backpack",
+      "expected": "1 dòng Backpack, 29.99 USD, QTY 1, badge 1",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:35:17.592Z"
+    },
+    {
+      "id": "TC-F04-005",
+      "steps": "Quay Products; thêm Bike Light",
+      "expected": "Badge 2; hai sản phẩm có Remove",
+      "state": {
+        "badge": "2",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          },
+          {
+            "button": "remove-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99"
+          },
+          {
+            "button": "add-to-cart-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99"
+          }
+        ],
+        "title": "Products",
+        "url": "/inventory.html"
+      },
+      "at": "2026-12-19T14:35:21.246Z"
+    },
+    {
+      "id": "TC-F04-006",
+      "steps": "Mở giỏ có Backpack và Bike Light",
+      "expected": "Hai dòng đúng tên, giá, mỗi QTY 1, badge 2",
+      "state": {
+        "badge": "2",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:35:28.519Z"
+    },
+    {
+      "id": "TC-F04-007",
+      "steps": "Reload giỏ 2 món",
+      "expected": "Hai dòng và badge 2 được giữ",
+      "state": {
+        "badge": "2",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:35:35.472Z"
+    },
+    {
+      "id": "TC-F04-008",
+      "steps": "Remove Bike Light trong Cart",
+      "expected": "Chỉ Backpack, badge 1",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:35:38.161Z"
+    },
+    {
+      "id": "TC-F04-009",
+      "steps": "Continue Shopping với giỏ 1 món",
+      "expected": "Products; Backpack Remove, Bike Light Add, badge 1",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99"
+          },
+          {
+            "button": "add-to-cart-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99"
+          }
+        ],
+        "title": "Products",
+        "url": "/inventory.html"
+      },
+      "at": "2026-12-19T14:35:40.337Z"
+    },
+    {
+      "id": "TC-F04-010",
+      "steps": "Thêm lại Bike Light rồi Remove Backpack tại Products",
+      "expected": "Badge 1, Backpack Add, Bike Light Remove",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "add-to-cart-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          },
+          {
+            "button": "remove-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99"
+          },
+          {
+            "button": "add-to-cart-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99"
+          }
+        ],
+        "title": "Products",
+        "url": "/inventory.html"
+      },
+      "at": "2026-12-19T14:35:43.790Z"
+    },
+    {
+      "id": "TC-F04-011",
+      "steps": "Mở giỏ sau khi Remove từ Products",
+      "expected": "Chỉ Bike Light với giá $9.99, QTY 1",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:35:46.519Z"
+    },
+    {
+      "id": "TC-F04-012",
+      "steps": "Remove món cuối",
+      "expected": "Cart trống, badge 0",
+      "state": {
+        "badge": "0",
+        "buttons": [],
+        "items": [],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:35:48.662Z"
+    },
+    "- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - generic: Swag Labs\n  - button \"Cart, empty\"\n  - button \"Back to products\"\n- main:\n  - img \"Sauce Labs Backpack\"\n  - generic: Sauce Labs Backpack\n  - generic: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.\n  - generic: $29.99\n  - button \"Add to cart\"\n- contentinfo:\n  - list:\n    - link \"X\":\n      - /url: https://x.com/saucelabs\n    - link \"Facebook\":\n      - /url: https://www.facebook.com/saucelabs\n    - link \"LinkedIn\":\n      - /url: https://www.linkedin.com/company/sauce-labs/\n  - generic: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy",
+    {
+      "id": "TC-F04-013",
+      "steps": "Thêm Backpack từ trang chi tiết",
+      "expected": "Badge 1; detail có Remove",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          }
+        ],
+        "url": "/inventory-item.html"
+      },
+      "at": "2026-12-19T14:38:20.402Z"
+    },
+    {
+      "id": "TC-F04-014",
+      "steps": "Mở Cart ngay từ trang chi tiết",
+      "expected": "Chỉ Backpack $29.99, QTY 1",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:38:27.405Z"
+    },
+    {
+      "id": "TC-F04-015",
+      "steps": "Xóa Backpack rồi thêm lại ở Products; mở Cart",
+      "expected": "Chỉ một dòng Backpack và badge 1",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:38:38.030Z"
+    },
+    {
+      "id": "TC-F04-016",
+      "steps": "Thêm đủ 6 sản phẩm khác nhau, mở Cart",
+      "expected": "Đủ 6 dòng, mỗi QTY 1, badge 6; tên và giá đúng",
+      "state": {
+        "badge": "6",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:38:54.979Z"
+    },
+    {
+      "id": "TC-F04-017",
+      "steps": "Checkout từ giỏ 6 món",
+      "expected": "Checkout: Your Information và badge 6",
+      "state": {
+        "badge": "6",
+        "buttons": [],
+        "items": [],
+        "title": "Checkout: Your Information",
+        "url": "/checkout-step-one.html"
+      },
+      "at": "2026-12-19T14:38:57.245Z"
+    },
+    "- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - generic: Swag Labs\n  - button \"Cart, 6 items\":\n    - generic: \"6\"\n  - generic: \"Checkout: Your Information\"\n- main:\n  - form \"Checkout information\":\n    - textbox \"First Name\"\n    - textbox \"Last Name\"\n    - textbox \"Zip/Postal Code\"\n    - button \"Cancel\"\n    - button \"Continue\"\n- contentinfo:\n  - list:\n    - link \"X\":\n      - /url: https://x.com/saucelabs\n    - link \"Facebook\":\n      - /url: https://www.facebook.com/saucelabs\n    - link \"LinkedIn\":\n      - /url: https://www.linkedin.com/company/sauce-labs/\n  - generic: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy",
+    {
+      "id": "TC-F04-018",
+      "steps": "Trong Cart chứa 6 món, Reset App State rồi đóng menu",
+      "expected": "Giỏ trống ngay, badge 0, không còn dòng",
+      "state": {
+        "badge": "0",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99",
+            "qty": "1"
+          },
+          {
+            "button": "remove-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      },
+      "at": "2026-12-19T14:39:32.839Z"
+    },
+    "- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - generic: Swag Labs\n  - button \"Cart, empty\"\n  - generic: Your Cart\n- main:\n  - generic: QTY\n  - generic: Description\n  - generic: \"1\"\n  - button \"View details for Sauce Labs Backpack\":\n    - generic: Sauce Labs Backpack\n  - generic: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.\n  - generic: $29.99\n  - button \"Remove\"\n  - generic: \"1\"\n  - button \"View details for Sauce Labs Bike Light\":\n    - generic: Sauce Labs Bike Light\n  - generic: A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.\n  - generic: $9.99\n  - button \"Remove\"\n  - generic: \"1\"\n  - button \"View details for Sauce Labs Bolt T-Shirt\":\n    - generic: Sauce Labs Bolt T-Shirt\n  - generic: Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.\n  - generic: $15.99\n  - button \"Remove\"\n  - generic: \"1\"\n  - button \"View details for Sauce Labs Fleece Jacket\":\n    - generic: Sauce Labs Fleece Jacket\n  - generic: It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.\n  - generic: $49.99\n  - button \"Remove\"\n  - generic: \"1\"\n  - button \"View details for Sauce Labs Onesie\":\n    - generic: Sauce Labs Onesie\n  - generic: Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.\n  - generic: $7.99\n  - button \"Remove\"\n  - generic: \"1\"\n  - button \"View details for Test.allTheThings() T-Shirt (Red)\":\n    - generic: Test.allTheThings() T-Shirt (Red)\n  - generic: This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.\n  - generic: $15.99\n  - button \"Remove\"\n  - button \"Continue Shopping\"\n  - button \"Checkout\"\n- contentinfo:\n  - list:\n    - link \"X\":\n      - /url: https://x.com/saucelabs\n    - link \"Facebook\":\n      - /url: https://www.facebook.com/saucelabs\n    - link \"LinkedIn\":\n      - /url: https://www.linkedin.com/company/sauce-labs/\n  - generic: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy",
+    {
+      "afterReload": {
+        "badge": "0",
+        "buttons": [],
+        "items": [],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      }
+    },
+    {
+      "retest18": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      }
+    },
+    "- generic: Swag Labs\n- main:\n  - form \"Login\":\n    - textbox \"Username\"\n    - textbox \"Password\"\n    - button \"Login\"\n  - heading \"Accepted usernames are:\" [level=4]\n  - text: standard_user\n  - text: locked_out_user\n  - text: problem_user\n  - text: performance_glitch_user\n  - text: error_user\n  - text: visual_user\n  - heading \"Password for all users:\" [level=4]\n  - text: secret_sauce",
+    "- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - generic: Swag Labs\n  - button \"Cart, 1 items\":\n    - generic: \"1\"\n  - generic: Products\n  - generic: Name (A to Z)\n  - combobox \"Sort products\":\n    - option \"Name (A to Z)\" [selected]\n    - option \"Name (Z to A)\"\n    - option \"Price (low to high)\"\n    - option \"Price (high to low)\"\n- main:\n  - button \"View details for Sauce Labs Backpack\":\n    - img \"Sauce Labs Backpack\"\n  - button \"View details for Sauce Labs Backpack\":\n    - generic: Sauce Labs Backpack\n  - generic: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.\n  - generic: $29.99\n  - button \"Remove\"\n  - button \"View details for Sauce Labs Bike Light\":\n    - img \"Sauce Labs Bike Light\"\n  - button \"View details for Sauce Labs Bike Light\":\n    - generic: Sauce Labs Bike Light\n  - generic: A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.\n  - generic: $9.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Bolt T-Shirt\":\n    - img \"Sauce Labs Bolt T-Shirt\"\n  - button \"View details for Sauce Labs Bolt T-Shirt\":\n    - generic: Sauce Labs Bolt T-Shirt\n  - generic: Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.\n  - generic: $15.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Fleece Jacket\":\n    - img \"Sauce Labs Fleece Jacket\"\n  - button \"View details for Sauce Labs Fleece Jacket\":\n    - generic: Sauce Labs Fleece Jacket\n  - generic: It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.\n  - generic: $49.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Onesie\":\n    - img \"Sauce Labs Onesie\"\n  - button \"View details for Sauce Labs Onesie\":\n    - generic: Sauce Labs Onesie\n  - generic: Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.\n  - generic: $7.99\n  - button \"Add to cart\"\n  - button \"View details for Test.allTheThings() T-Shirt (Red)\":\n    - img \"Test.allTheThings() T-Shirt (Red)\"\n  - button \"View details for Test.allTheThings() T-Shirt (Red)\":\n    - generic: Test.allTheThings() T-Shirt (Red)\n  - generic: This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.\n  - generic: $15.99\n  - button \"Add to cart\"\n- contentinfo:\n  - list:\n    - link \"X\":\n      - /url: https://x.com/saucelabs\n    - link \"Facebook\":\n      - /url: https://www.facebook.com/saucelabs\n    - link \"LinkedIn\":\n      - /url: https://www.linkedin.com/company/sauce-labs/\n  - generic: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy",
+    {
+      "id": "TC-F04-019",
+      "steps": "problem_user, giỏ trống: Add Fleece Jacket tại Products",
+      "expected": "Badge 1 và Fleece Jacket chuyển Remove",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99"
+          },
+          {
+            "button": "add-to-cart-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99"
+          }
+        ],
+        "title": "Products",
+        "url": "/inventory.html"
+      },
+      "at": "2026-12-19T14:40:18.687Z"
+    },
+    "Error: Playwright selector deadline exceeded\nwaiting on click for selector [data-test=\"add-to-cart-sauce-labs-backpack\"]\nLocator diagnostics: {\"kind\":\"no_matches\",\"action\":\"click\",\"locator\":\"[data-test=\\\"add-to-cart-sauce-labs-backpack\\\"]\",\"matchCount\":0,\"matches\":[],\"visibleCount\":0,\"truncated\":false}",
+    {
+      "before19retest": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99"
+          },
+          {
+            "button": "add-to-cart-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99"
+          }
+        ],
+        "title": "Products",
+        "url": "/inventory.html"
+      }
+    },
+    {
+      "after19retest": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bike-light",
+            "desc": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+            "name": "Sauce Labs Bike Light",
+            "price": "$9.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-bolt-t-shirt",
+            "desc": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": "$15.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-fleece-jacket",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          },
+          {
+            "button": "add-to-cart-sauce-labs-onesie",
+            "desc": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+            "name": "Sauce Labs Onesie",
+            "price": "$7.99"
+          },
+          {
+            "button": "add-to-cart-test.allthethings()-t-shirt-(red)",
+            "desc": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton.",
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": "$15.99"
+          }
+        ],
+        "title": "Products",
+        "url": "/inventory.html"
+      }
+    },
+    {
+      "before20": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      }
+    },
+    {
+      "id": "TC-F04-020",
+      "steps": "Từ Cart của problem_user, nhấn tên Backpack",
+      "expected": "Mở chi tiết Backpack, đúng tên và $29.99; badge giữ nguyên",
+      "state": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "add-to-cart",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          }
+        ],
+        "url": "/inventory-item.html"
+      },
+      "at": "2026-12-19T14:44:01.712Z"
+    },
+    "- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - generic: Swag Labs\n  - button \"Cart, 1 items\":\n    - generic: \"1\"\n  - button \"Back to products\"\n- main:\n  - img \"Sauce Labs Fleece Jacket\"\n  - generic: Sauce Labs Fleece Jacket\n  - generic: It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.\n  - generic: $49.99\n  - button \"Add to cart\"\n- contentinfo:\n  - list:\n    - link \"X\":\n      - /url: https://x.com/saucelabs\n    - link \"Facebook\":\n      - /url: https://www.facebook.com/saucelabs\n    - link \"LinkedIn\":\n      - /url: https://www.linkedin.com/company/sauce-labs/\n  - generic: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy",
+    {
+      "before20repeat": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "remove-sauce-labs-backpack",
+            "desc": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+            "name": "Sauce Labs Backpack",
+            "price": "$29.99",
+            "qty": "1"
+          }
+        ],
+        "title": "Your Cart",
+        "url": "/cart.html"
+      }
+    },
+    {
+      "after20repeat": {
+        "badge": "1",
+        "buttons": [],
+        "items": [
+          {
+            "button": "add-to-cart",
+            "desc": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+            "name": "Sauce Labs Fleece Jacket",
+            "price": "$49.99"
+          }
+        ],
+        "url": "/inventory-item.html"
+      },
+      "url": "https://www.saucedemo.com/inventory-item.html?id=5"
+    },
+    "Error: Playwright selector deadline exceeded\nlocator.fill failed for selector internal:role=textbox[name=\"Username\"i]\nLocator diagnostics: {\"kind\":\"no_matches\",\"action\":\"fill\",\"locator\":\"internal:role=textbox[name=\\\"Username\\\"i]\",\"matchCount\":0,\"matches\":[],\"visibleCount\":0,\"truncated\":false}"
+  ]
+}

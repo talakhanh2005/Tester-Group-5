@@ -1,0 +1,8 @@
+Actual local Node 24.24.0 run (19/12/2026), exact source from pinned commit ffc18c02:
+✔ UT-F04-001 empty (1.668997ms)
+✔ UT-F04-002 add, persist and notify (0.372381ms)
+✔ UT-F04-003 duplicate (0.136626ms)
+✔ UT-F04-004 remove and absent remove (0.157858ms)
+✔ UT-F04-005 reset (0.189375ms)
+ tests 5; pass 5; fail 0; skipped 0; duration 134.658328ms
+This is Node test runner smoke, not Jest output.
