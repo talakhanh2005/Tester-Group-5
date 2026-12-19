@@ -24,3 +24,10 @@ Lưu trữ tài liệu và theo dõi tiến độ thực hiện tiểu luận tr
 - Gắn nhãn phù hợp và giao người phụ trách.
 - Cập nhật trạng thái công việc trên GitHub Projects.
 - Khi hoàn thành, chuyển Issue sang Done.
+
+
+## Kiểm thử SauceDemo
+
+- [Hướng dẫn chạy unit test, Playwright và GitHub Actions](docs/huong-dan-kiem-thu-F02-F03.md)
+- [CFG và các đường đi độc lập của F02](docs/white-box/F02-sortByOption.md)
+- [Minh chứng kiểm thử F02 và F03](evidence/F02-F03/)
