@@ -1,0 +1,5 @@
+{
+  "time": "2026-12-19T09:05:44.685Z",
+  "url": "https://www.saucedemo.com/",
+  "state": "- generic: Swag Labs\n- main:\n  - form \"Login\":\n    - textbox \"Username\"\n    - textbox \"Password\" [active]\n    - button \"Login\"\n  - heading \"Accepted usernames are:\" [level=4]\n  - text: standard_user\n  - text: locked_out_user\n  - text: problem_user\n  - text: performance_glitch_user\n  - text: error_user\n  - text: visual_user\n  - heading \"Password for all users:\" [level=4]\n  - text: secret_sauce"
+}

@@ -1,0 +1,8 @@
+digraph F01 {
+graph [rankdir=TB, bgcolor="white",pad=.12,ranksep=.32];
+node [fontname="DejaVu Sans",fontsize=13,shape=box,style="rounded,filled",fillcolor="#E6F4F5",color="#216675",margin=".16,.10"];
+edge [fontname="DejaVu Sans",fontsize=11,color="#25536C"];
+a [label="1   Vào hàm",shape=oval]; b [label="2   password !== VALID_PASSWORD ?",shape=diamond,style=filled,fillcolor="#FFF1D7"];
+c [label="3   return false"]; d [label="4   return VALID_USERNAMES.includes(username)"];
+e [label="5   Kết thúc",shape=oval]; a->b;b->c[label=" Đúng"];b->d[label=" Sai"];c->e;d->e;
+}
