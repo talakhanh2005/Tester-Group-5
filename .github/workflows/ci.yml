@@ -1,0 +1,97 @@
+name: F05 SauceDemo Checkout tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    name: F05 unit tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: saucelabs/sample-app-web
+          ref: ffc18c02fd8c676509f036844e6d51efe84a2b40
+          path: .upstream
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Prepare F05 unit tests
+        shell: bash
+        run: |
+          mkdir -p artifacts/unit .upstream/src/course-unit
+          cp -R tests/unit/. .upstream/src/course-unit/
+          cp tests/jest.course.config.cjs .upstream/
+          git -C .upstream rev-parse HEAD > artifacts/unit/upstream-commit.txt
+
+      - name: Install upstream dependencies
+        working-directory: .upstream
+        env:
+          HUSKY: '0'
+        run: npm ci
+
+      - name: Run F05 unit tests
+        working-directory: .upstream
+        shell: bash
+        run: |
+          set -o pipefail
+          npm test -- --config=jest.course.config.cjs --runInBand \
+            --json --outputFile=../artifacts/unit/jest.json \
+            --coverageDirectory=../artifacts/unit/coverage \
+            2>&1 | tee ../artifacts/unit/jest.log
+
+      - name: Upload F05 unit reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: f05-unit-reports
+          path: artifacts/unit/
+          if-no-files-found: warn
+
+  ui:
+    name: F05 UI regression tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Prepare F05 UI reports
+        run: mkdir -p artifacts/ui
+
+      - name: Install test dependencies
+        run: python -m pip install -r tests/requirements-e2e.txt
+
+      - name: Install Chromium
+        run: python -m playwright install --with-deps chromium
+
+      - name: Run F05 UI regression tests
+        shell: bash
+        run: |
+          set -o pipefail
+          python -m pytest tests/e2e -v --browser chromium \
+            --junitxml=artifacts/ui/junit.xml --output=artifacts/ui/runs \
+            --screenshot=on --tracing=retain-on-failure --video=retain-on-failure \
+            2>&1 | tee artifacts/ui/pytest.log
+
+      - name: Upload F05 UI reports and evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: f05-ui-reports
+          path: artifacts/ui/
+          if-no-files-found: warn
