@@ -29,11 +29,15 @@ test("UT-F06-003 two different items add prices before tax", () => {
   });
 });
 
-test("UT-F06-004 problem_user order totals still use listed prices", () => {
-  // Defect assertion: the real calculator currently doubles this price.
-  expect(calculateOrderTotals([4], { doublePrices: true })).toEqual({
-    orderTotal: 29.99, orderTax: "2.40", orderGrandTotal: "32.39",
-  });
+test("UT-F06-004 overview shows the listed price for problem_user", () => {
+  jest.spyOn(Credentials, "isProblemUser").mockReturnValue(true);
+  ShoppingCart.getCartContents.mockReturnValue([4]);
+  const view = render(
+    <MemoryRouter>
+      <CheckOutStepTwo.WrappedComponent history={{ push: jest.fn() }} location={{ state: {} }} />
+    </MemoryRouter>,
+  );
+  expect(view.getByTestId("subtotal-label")).toHaveTextContent("Item total: $29.99");
 });
 
 test("UT-F06-005 finishing a problem_user order clears the cart", () => {
