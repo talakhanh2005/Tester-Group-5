@@ -71,3 +71,13 @@ def test_TC_F05_016_first_name_whitespace_is_rejected(page: Page) -> None:
 
     expect(page).to_have_url(re.compile(r"/checkout-step-one\.html$"))
     expect(page.get_by_role("alert")).to_contain_text("First Name is required")
+
+
+@pytest.mark.xfail(strict=True, reason="UT-F05-005 reproduces the known error_user Last Name TypeError")
+def test_UT_F05_005_error_user_can_enter_last_name(page: Page) -> None:
+    """error_user should keep the Last Name value without a runtime error."""
+    checkout_information(page, "error_user")
+    last_name = page.get_by_placeholder("Last Name")
+    last_name.fill("Tester")
+
+    expect(last_name).to_have_value("Tester")
