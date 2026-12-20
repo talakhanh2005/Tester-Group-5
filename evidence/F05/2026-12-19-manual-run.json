@@ -109,7 +109,7 @@
     "status": "Fail",
     "actual": "First Name containing one space is accepted; Continue opens Checkout: Overview instead of showing First Name is required",
     "url": "https://www.saucedemo.com/checkout-step-one.html",
-    "screenshot": null
+    "screenshot": "evidence/F05/BUG-F05-001.png"
   },
   {
     "id": "TC-F05-017",
