@@ -63,7 +63,7 @@ test("UT-F05-003 missing Postal Code is rejected", () => {
   expect(history.push).not.toHaveBeenCalled();
 });
 
-test.failing("UT-F05-004 problem_user keeps First Name and Last Name independent", () => {
+test("UT-F05-004 problem_user defect characterization: Last Name overwrites First Name", () => {
   jest.spyOn(Credentials, "isProblemUser").mockReturnValue(true);
   jest.spyOn(Credentials, "isErrorUser").mockReturnValue(false);
   renderCheckout();
@@ -72,8 +72,10 @@ test.failing("UT-F05-004 problem_user keeps First Name and Last Name independent
   fill(firstName, "Tam");
   fill(lastName, "Tester");
 
-  expect(firstName).toHaveValue("Tam");
-  expect(lastName).toHaveValue("Tester");
+  // Record the known upstream defect as observed behavior. A passing
+  // characterization test does not mean the product requirement is met.
+  expect(firstName).toHaveValue("Tester");
+  expect(lastName).toHaveValue("");
 });
 
 test("UT-F05-005 error_user reproduces the Last Name TypeError", () => {

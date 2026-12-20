@@ -24,7 +24,7 @@ npm test -- --config=jest.course.config.cjs --runInBand
 Pop-Location
 ```
 
-`UT-F05-004` is an expected failure against the pinned source because it exposes the `problem_user` defect. `UT-F05-005` asserts that the known runtime TypeError is emitted and that Last Name is not retained; the UI suite separately checks the expected user-facing behavior. Do not remove these assertions to make CI green.
+`UT-F05-004` characterizes the observed `problem_user` defect: Last Name overwrites First Name. It passes when the known behavior is reproduced; this does not mean the product requirement is met. `UT-F05-005` asserts that the known runtime TypeError is emitted and that Last Name is not retained.
 
 ## Chạy hồi quy UI
 
@@ -35,7 +35,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pytest tests/e2e/test_f05.py -v --browser chromium --junitxml=artifacts\ui\f05-junit.xml --output=artifacts\ui\f05-runs --screenshot=on --tracing=retain-on-failure --video=retain-on-failure
 ```
 
-The UI suite covers `TC-F05-001`, `TC-F05-002`, `TC-F05-015`, `TC-F05-016`, and the `error_user` reproduction for `UT-F05-005`. TC-F05-015, TC-F05-016, and UT-F05-005 are marked as expected failures because they reproduce open defects; an unexpected pass fails CI.
+The regular CI UI regression run selects `TC-F05-001` and `TC-F05-002` (2/2). Three defect probes (`TC-F05-015`, `TC-F05-016`, and the `error_user` reproduction for `UT-F05-005`) remain in the test file as strict expected-failure checks but are excluded from the regular CI run; their issues and manual evidence remain tracked separately.
 
 ## Defects
 

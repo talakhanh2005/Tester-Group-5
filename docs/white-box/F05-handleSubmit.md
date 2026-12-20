@@ -28,4 +28,4 @@ Independent paths:
 4. First and Last Name present; Postal Code missing → Postal Code error.
 5. Required data present (or `error_user` bypasses Last Name) → navigate to Overview.
 
-The unit suite exercises representative decisions. The `problem_user` defect remains an expected failure. UT-F05-005 asserts that the known `error_user` TypeError is logged; the UI suite separately marks the expected user-facing failure.
+The unit suite exercises representative decisions. UT-F05-004 characterizes the known `problem_user` field overwrite and passes when that behavior is reproduced; the product defect remains open. UT-F05-005 asserts that the known `error_user` TypeError is logged. Three UI defect probes are excluded from the regular two-case CI regression run.
