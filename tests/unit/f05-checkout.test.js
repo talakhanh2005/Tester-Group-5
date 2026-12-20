@@ -76,12 +76,26 @@ test.failing("UT-F05-004 problem_user keeps First Name and Last Name independent
   expect(lastName).toHaveValue("Tester");
 });
 
-test.skip("UT-F05-005 error_user Last Name runtime error is covered by the UI regression", () => {
+test("UT-F05-005 error_user reproduces the Last Name TypeError", () => {
   jest.spyOn(Credentials, "isProblemUser").mockReturnValue(false);
   jest.spyOn(Credentials, "isErrorUser").mockReturnValue(true);
   renderCheckout();
   const lastName = screen.getByPlaceholderText("Last Name");
+  const runtimeErrors = [];
+  const captureRuntimeError = (event) => {
+    runtimeErrors.push(event.error);
+    event.preventDefault();
+  };
+  window.addEventListener("error", captureRuntimeError);
 
-  fill(lastName, "Tester");
-  expect(lastName).toHaveValue("Tester");
+  try {
+    fill(lastName, "Tester");
+  } finally {
+    window.removeEventListener("error", captureRuntimeError);
+  }
+
+  expect(lastName).not.toHaveValue("Tester");
+  expect(runtimeErrors.some((error) =>
+    error instanceof TypeError && /Cannot read properties of undefined/.test(error.message),
+  )).toBe(true);
 });

@@ -28,4 +28,4 @@ Independent paths:
 4. First and Last Name present; Postal Code missing → Postal Code error.
 5. Required data present (or `error_user` bypasses Last Name) → navigate to Overview.
 
-The unit suite exercises representative decisions. The `problem_user` and `error_user` defects remain asserted as failures and are not hidden by the test harness.
+The unit suite exercises representative decisions. The `problem_user` defect remains an expected failure. UT-F05-005 asserts that the known `error_user` TypeError is logged; the UI suite separately marks the expected user-facing failure.

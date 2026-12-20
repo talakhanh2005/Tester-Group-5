@@ -107,7 +107,7 @@
   {
     "id": "TC-F05-016",
     "status": "Fail",
-    "actual": "problem_user: Continue stays on form and reports Last Name is required; duplicate finding, see existing issue #10",
+    "actual": "First Name containing one space is accepted; Continue opens Checkout: Overview instead of showing First Name is required",
     "url": "https://www.saucedemo.com/checkout-step-one.html",
     "screenshot": null
   },

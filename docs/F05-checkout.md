@@ -24,7 +24,7 @@ npm test -- --config=jest.course.config.cjs --runInBand
 Pop-Location
 ```
 
-`UT-F05-004` and `UT-F05-005` are expected to fail against the pinned source because they expose the demo account defects documented below. Do not remove their assertions to make CI green.
+`UT-F05-004` is an expected failure against the pinned source because it exposes the `problem_user` defect. `UT-F05-005` asserts that the known runtime TypeError is emitted and that Last Name is not retained; the UI suite separately checks the expected user-facing behavior. Do not remove these assertions to make CI green.
 
 ## Chạy hồi quy UI
 
@@ -35,12 +35,12 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pytest tests/e2e/test_f05.py -v --browser chromium --junitxml=artifacts\ui\f05-junit.xml --output=artifacts\ui\f05-runs --screenshot=on --tracing=retain-on-failure --video=retain-on-failure
 ```
 
-The UI suite covers `TC-F05-001`, `TC-F05-002`, and `TC-F05-016`. The problem-user case is expected to fail until the upstream demo is fixed.
+The UI suite covers `TC-F05-001`, `TC-F05-002`, `TC-F05-015`, `TC-F05-016`, and the `error_user` reproduction for `UT-F05-005`. TC-F05-015, TC-F05-016, and UT-F05-005 are marked as expected failures because they reproduce open defects; an unexpected pass fails CI.
 
 ## Defects
 
 - `BUG-F05-001`: Checkout accepts whitespace-only values for required fields; exploratory UI run reproduced 2/2. See `evidence/F05/BUG-F05-001.md` and GitHub issue #22.
 - `BUG-F05-002`: error_user's Last Name handler reads `evt.totallyUndefined.value` and throws a TypeError; linked case: `UT-F05-005`. UI confirmation and tracking: GitHub issue #21.
-- The `problem_user` overwrite recorded by `TC-F05-015/016` duplicates existing issues #10/#7; retained as historical evidence and not counted as a separate issue for Tâm.
+- `TC-F05-015` records the `problem_user` overwrite, which duplicates existing issue #10 (original issue #7). It is retained as historical evidence and not counted as a separate issue for Tâm.
 
 See [white-box analysis](white-box/F05-handleSubmit.md) for the real function's CFG and V(G).
