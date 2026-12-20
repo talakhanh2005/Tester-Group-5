@@ -35,12 +35,11 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pytest tests/e2e/test_f05.py -v --browser chromium --junitxml=artifacts\ui\f05-junit.xml --output=artifacts\ui\f05-runs --screenshot=on --tracing=retain-on-failure --video=retain-on-failure
 ```
 
-The regular CI UI regression run selects `TC-F05-001` and `TC-F05-002` (2/2). Three defect probes (`TC-F05-015`, `TC-F05-016`, and the `error_user` reproduction for `UT-F05-005`) remain in the test file as strict expected-failure checks but are excluded from the regular CI run; their issues and manual evidence remain tracked separately.
+The regular CI UI regression run selects `TC-F05-001` and `TC-F05-002` (2/2). `TC-F05-015` reproduces the `error_user` TypeError tracked by issue #21; `TC-F05-016` reproduces the whitespace validation issue #22. Both are strict expected-failure checks outside the regular regression selection. `UT-F05-005` independently characterizes the same error_user defect in the unit suite.
 
 ## Defects
 
 - `BUG-F05-001`: Checkout accepts whitespace-only values for required fields; exploratory UI run reproduced 2/2. See `evidence/F05/BUG-F05-001.md` and GitHub issue #22.
-- `BUG-F05-002`: error_user's Last Name handler reads `evt.totallyUndefined.value` and throws a TypeError; linked case: `UT-F05-005`. UI confirmation and tracking: GitHub issue #21.
-- `TC-F05-015` records the `problem_user` overwrite, which duplicates existing issue #10 (original issue #7). It is retained as historical evidence and not counted as a separate issue for Tâm.
+- `BUG-F05-002`: error_user's Last Name handler reads `evt.totallyUndefined.value` and throws a TypeError; linked cases: `TC-F05-015` and `UT-F05-005`. UI confirmation and tracking: GitHub issue #21.
 
 See [white-box analysis](white-box/F05-handleSubmit.md) for the real function's CFG and V(G).

@@ -100,9 +100,9 @@
   {
     "id": "TC-F05-015",
     "status": "Fail",
-    "actual": "problem_user: Last Name input overwrites First Name and leaves Last Name blank; duplicate finding, see existing issue #10",
+    "actual": "error_user: entering Last Name Tester throws TypeError; Last Name remains blank; see issue #21",
     "url": "https://www.saucedemo.com/checkout-step-one.html",
-    "screenshot": null
+    "screenshot": "evidence/F05/BUG-F05-002.png"
   },
   {
     "id": "TC-F05-016",
