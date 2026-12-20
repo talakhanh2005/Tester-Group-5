@@ -1,0 +1,387 @@
+{
+  "environment": {
+    "date_local": "2026-12-19",
+    "time_zone": "Asia/Saigon",
+    "browser": "ChatGPT in-app",
+    "site": "https://www.saucedemo.com",
+    "account": "standard_user",
+    "method": "Tương tác giao diện bằng trình duyệt ChatGPT. Đọc công khai dữ liệu hiển thị và thuộc tính DOM."
+  },
+  "reference_commit": "ffc18c02fd8c676509f036844e6d51efe84a2b40",
+  "deployment_commit": null,
+  "list": {
+    "default": {
+      "selected": "az",
+      "ids": [
+        4,
+        0,
+        1,
+        5,
+        2,
+        3
+      ],
+      "prices": [
+        "$29.99",
+        "$9.99",
+        "$15.99",
+        "$49.99",
+        "$7.99",
+        "$15.99"
+      ]
+    },
+    "checks": {
+      "unique_count": 6,
+      "names_matched": 6,
+      "prices_matched": 6,
+      "images_matched": 6,
+      "descriptions_matched": 6
+    },
+    "modes": {
+      "za": {
+        "selected": "za",
+        "ids": [
+          3,
+          2,
+          5,
+          1,
+          0,
+          4
+        ],
+        "prices": [
+          "$15.99",
+          "$7.99",
+          "$49.99",
+          "$15.99",
+          "$9.99",
+          "$29.99"
+        ]
+      },
+      "lohi": {
+        "selected": "lohi",
+        "ids": [
+          2,
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        "prices": [
+          "$7.99",
+          "$9.99",
+          "$15.99",
+          "$15.99",
+          "$29.99",
+          "$49.99"
+        ]
+      },
+      "hilo": {
+        "selected": "hilo",
+        "ids": [
+          5,
+          4,
+          1,
+          3,
+          0,
+          2
+        ],
+        "prices": [
+          "$49.99",
+          "$29.99",
+          "$15.99",
+          "$15.99",
+          "$9.99",
+          "$7.99"
+        ]
+      },
+      "az": {
+        "selected": "az",
+        "ids": [
+          4,
+          0,
+          1,
+          5,
+          2,
+          3
+        ],
+        "prices": [
+          "$29.99",
+          "$9.99",
+          "$15.99",
+          "$49.99",
+          "$7.99",
+          "$15.99"
+        ]
+      }
+    },
+    "tied_product_ids": {
+      "lohi": [
+        1,
+        3
+      ],
+      "hilo": [
+        1,
+        3
+      ]
+    },
+    "transition_hilo_to_az": {
+      "from": {
+        "selected": "hilo",
+        "ids": [
+          5,
+          4,
+          1,
+          3,
+          0,
+          2
+        ],
+        "prices": [
+          "$49.99",
+          "$29.99",
+          "$15.99",
+          "$15.99",
+          "$9.99",
+          "$7.99"
+        ]
+      },
+      "to": {
+        "selected": "az",
+        "ids": [
+          4,
+          0,
+          1,
+          5,
+          2,
+          3
+        ],
+        "prices": [
+          "$29.99",
+          "$9.99",
+          "$15.99",
+          "$49.99",
+          "$7.99",
+          "$15.99"
+        ]
+      }
+    },
+    "preserves_all_ids": true
+  },
+  "detail": {
+    "title0": {
+      "id": 0,
+      "url": "https://www.saucedemo.com/inventory-item.html?id=0",
+      "name": "Sauce Labs Bike Light",
+      "price": "$9.99",
+      "name_matches": true,
+      "price_matches": true,
+      "description_matches": true,
+      "image_matches_and_loaded": true,
+      "image_alt_matches": true,
+      "back_to_products_visible": true
+    },
+    "image5": {
+      "id": 5,
+      "url": "https://www.saucedemo.com/inventory-item.html?id=5",
+      "name": "Sauce Labs Fleece Jacket",
+      "price": "$49.99",
+      "name_matches": true,
+      "price_matches": true,
+      "description_matches": true,
+      "image_matches_and_loaded": true,
+      "image_alt_matches": true,
+      "back_to_products_visible": true
+    },
+    "query1": {
+      "id": 1,
+      "url": "https://www.saucedemo.com/inventory-item.html?id=1",
+      "name": "Sauce Labs Bolt T-Shirt",
+      "price": "$15.99",
+      "name_matches": true,
+      "price_matches": true,
+      "description_matches": true,
+      "image_matches_and_loaded": true,
+      "image_alt_matches": true,
+      "back_to_products_visible": true
+    },
+    "query4": {
+      "id": 4,
+      "url": "https://www.saucedemo.com/inventory-item.html?id=4",
+      "name": "Sauce Labs Backpack",
+      "price": "$29.99",
+      "name_matches": true,
+      "price_matches": true,
+      "description_matches": true,
+      "image_matches_and_loaded": true,
+      "image_alt_matches": true,
+      "back_to_products_visible": true
+    },
+    "reopened4": {
+      "id": 4,
+      "url": "https://www.saucedemo.com/inventory-item.html?id=4",
+      "name": "Sauce Labs Backpack",
+      "price": "$29.99",
+      "name_matches": true,
+      "price_matches": true,
+      "description_matches": true,
+      "image_matches_and_loaded": true,
+      "image_alt_matches": true,
+      "back_to_products_visible": true
+    },
+    "query_minus1": {
+      "id": -1,
+      "name": "ITEM NOT FOUND",
+      "price_display": "$√-1",
+      "back_to_products_visible": true,
+      "add_to_cart_visible_and_enabled": true
+    },
+    "query6": {
+      "id": 6,
+      "name": "ITEM NOT FOUND",
+      "price_display": "$√-1",
+      "back_to_products_visible": true
+    },
+    "back_to_products": {
+      "url": "https://www.saucedemo.com/inventory.html",
+      "selected": "az",
+      "ids": [
+        4,
+        0,
+        1,
+        5,
+        2,
+        3
+      ],
+      "prices": [
+        "$29.99",
+        "$9.99",
+        "$15.99",
+        "$49.99",
+        "$7.99",
+        "$15.99"
+      ]
+    }
+  },
+  "note": "Bản ghi được tổng hợp từ quan sát DOM trong phiên chạy. Kết quả này áp dụng cho môi trường web công khai tại thời điểm kiểm thử.",
+  "test_results": [
+    {
+      "id": "TC-F02-001",
+      "status": "Pass",
+      "actual": "Có 6 thẻ. Các ID xuất hiện theo thứ tự 4, 0, 1, 5, 2, 3. Không trùng ID.",
+      "evidence_key": "list.default"
+    },
+    {
+      "id": "TC-F02-002",
+      "status": "Pass",
+      "actual": "6/6 tên khớp với dữ liệu nguồn.",
+      "evidence_key": "list.checks.names_matched"
+    },
+    {
+      "id": "TC-F02-003",
+      "status": "Pass",
+      "actual": "6/6 giá khớp. Giá xuất hiện từ $7.99 đến $49.99.",
+      "evidence_key": "list.checks.prices_matched"
+    },
+    {
+      "id": "TC-F02-004",
+      "status": "Pass",
+      "actual": "6/6 ảnh tải được, đúng tên tệp gốc và đúng alt.",
+      "evidence_key": "list.checks.images_matched"
+    },
+    {
+      "id": "TC-F02-005",
+      "status": "Pass",
+      "actual": "6/6 mô tả khớp với dữ liệu nguồn.",
+      "evidence_key": "list.checks.descriptions_matched"
+    },
+    {
+      "id": "TC-F02-006",
+      "status": "Pass",
+      "actual": "Dropdown chọn az. Thứ tự ID là 4, 0, 1, 5, 2, 3.",
+      "evidence_key": "list.default"
+    },
+    {
+      "id": "TC-F02-007",
+      "status": "Pass",
+      "actual": "Dropdown chọn za. Thứ tự ID là 3, 2, 5, 1, 0, 4.",
+      "evidence_key": "list.modes.za"
+    },
+    {
+      "id": "TC-F02-008",
+      "status": "Pass",
+      "actual": "Dropdown chọn lohi. Dãy giá: $7.99, $9.99, $15.99, $15.99, $29.99, $49.99.",
+      "evidence_key": "list.modes.lohi"
+    },
+    {
+      "id": "TC-F02-009",
+      "status": "Pass",
+      "actual": "Dropdown chọn hilo. Dãy giá: $49.99, $29.99, $15.99, $15.99, $9.99, $7.99.",
+      "evidence_key": "list.modes.hilo"
+    },
+    {
+      "id": "TC-F02-010",
+      "status": "Pass",
+      "actual": "Cả lohi và hilo đều hiển thị hai thẻ $15.99, tương ứng ID 1 và 3.",
+      "evidence_key": "list.tied_product_ids"
+    },
+    {
+      "id": "TC-F02-011",
+      "status": "Pass",
+      "actual": "Sau khi chuyển từ hilo sang az, thu được 4, 0, 1, 5, 2, 3.",
+      "evidence_key": "list.transition_hilo_to_az"
+    },
+    {
+      "id": "TC-F02-012",
+      "status": "Pass",
+      "actual": "Tất cả 5 trạng thái có đúng tập ID 0, 1, 2, 3, 4, 5.",
+      "evidence_key": "list.preserves_all_ids"
+    },
+    {
+      "id": "TC-F03-001",
+      "status": "Pass",
+      "actual": "URL id=0. Tên, giá và mô tả khớp. Ảnh đúng tệp, đúng alt và tải thành công. Nút Back to products hiển thị.",
+      "evidence_key": "detail.title0"
+    },
+    {
+      "id": "TC-F03-002",
+      "status": "Pass",
+      "actual": "URL id=5. Tên, giá và mô tả khớp. Ảnh đúng tệp, đúng alt và tải thành công. Nút Back to products hiển thị.",
+      "evidence_key": "detail.image5"
+    },
+    {
+      "id": "TC-F03-003",
+      "status": "Pass",
+      "actual": "Hiển thị Sauce Labs Bolt T-Shirt, $15.99. Tên, giá và mô tả khớp. Ảnh đúng tệp, đúng alt và tải thành công. Nút Back to products hiển thị.",
+      "evidence_key": "detail.query1"
+    },
+    {
+      "id": "TC-F03-004",
+      "status": "Pass",
+      "actual": "Hiển thị Sauce Labs Backpack, $29.99. Tên, giá và mô tả khớp. Ảnh đúng tệp, đúng alt và tải thành công. Nút Back to products hiển thị.",
+      "evidence_key": "detail.query4"
+    },
+    {
+      "id": "TC-F03-005",
+      "status": "Pass",
+      "actual": "Hiển thị ITEM NOT FOUND và có Back to products. Quan sát thêm OBS-F03-01.",
+      "evidence_key": "detail.query_minus1"
+    },
+    {
+      "id": "TC-F03-006",
+      "status": "Pass",
+      "actual": "Hiển thị ITEM NOT FOUND và có Back to products.",
+      "evidence_key": "detail.query6"
+    },
+    {
+      "id": "TC-F03-007",
+      "status": "Pass",
+      "actual": "Về /inventory.html. Có 6 thẻ theo thứ tự ID 4, 0, 1, 5, 2, 3.",
+      "evidence_key": "detail.back_to_products"
+    },
+    {
+      "id": "TC-F03-008",
+      "status": "Pass",
+      "actual": "URL id=4. Hiển thị Sauce Labs Backpack, $29.99. Ảnh và mô tả đều khớp.",
+      "evidence_key": "detail.reopened4"
+    }
+  ]
+}
