@@ -1,0 +1,142 @@
+[
+  {
+    "id": "TC-F05-001",
+    "status": "Pass",
+    "actual": "First Name is required when all fields are blank",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-002",
+    "status": "Pass",
+    "actual": "Continue opens Checkout: Overview with Tam / Tester / 700000",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-003",
+    "status": "Pass",
+    "actual": "Cancel returns to Products; Sauce Labs Backpack remains in cart",
+    "url": "https://www.saucedemo.com/inventory.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-004",
+    "status": "Pass",
+    "actual": "First Name is required when First Name is missing",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-005",
+    "status": "Pass",
+    "actual": "Last Name is required when Last Name is missing",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-006",
+    "status": "Pass",
+    "actual": "Postal Code is required when ZIP is missing",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-007",
+    "status": "Pass",
+    "actual": "First Name is required when First and Last Name are blank",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-008",
+    "status": "Pass",
+    "actual": "First Name is required when First Name and ZIP are blank",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-009",
+    "status": "Pass",
+    "actual": "Last Name is required when Last Name and ZIP are blank",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-010",
+    "status": "Pass",
+    "actual": "Dismiss validation error; remain on Checkout: Your Information",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-011",
+    "status": "Pass",
+    "actual": "After filling required fields, Continue opens Overview",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-012",
+    "status": "Pass",
+    "actual": "ZIP 700000 accepted; Checkout: Overview opens",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-013",
+    "status": "Pass",
+    "actual": "ZIP A1B 2C3 accepted; Checkout: Overview opens",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-014",
+    "status": "Pass",
+    "actual": "ZIP 01234 accepted; Checkout: Overview opens",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-015",
+    "status": "Fail",
+    "actual": "problem_user: Last Name input overwrites First Name and leaves Last Name blank; duplicate finding, see existing issue #10",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-016",
+    "status": "Fail",
+    "actual": "First Name containing one space is accepted; Continue opens Checkout: Overview instead of showing First Name is required",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-017",
+    "status": "Pass",
+    "actual": "After Last Name validation, First Name and ZIP remain; Last Name is required",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-018",
+    "status": "Pass",
+    "actual": "Keyboard navigation and Enter on Continue opens Overview",
+    "url": "https://www.saucedemo.com/checkout-step-two.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-019",
+    "status": "Pass",
+    "actual": "Cancel returns to Your Cart; Backpack remains",
+    "url": "https://www.saucedemo.com/cart.html",
+    "screenshot": null
+  },
+  {
+    "id": "TC-F05-020",
+    "status": "Pass",
+    "actual": "Reopening checkout after Cancel clears First Name, Last Name, and ZIP",
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "screenshot": null
+  }
+]

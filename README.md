@@ -24,3 +24,7 @@ Lưu trữ tài liệu và theo dõi tiến độ thực hiện tiểu luận tr
 - Gắn nhãn phù hợp và giao người phụ trách.
 - Cập nhật trạng thái công việc trên GitHub Projects.
 - Khi hoàn thành, chuyển Issue sang Done.
+
+## F05 – Checkout information (Tam)
+
+See [F05 test guide](docs/F05-checkout.md), [five unit tests](tests/unit/f05-checkout.test.js), [three UI regressions](tests/e2e/test_f05.py), [white-box CFG/V(G)](docs/white-box/F05-handleSubmit.md), and [evidence](evidence/F05/).
