@@ -9,8 +9,6 @@
 
 ## Chạy unit test
 
-Repo CI chép `tests/unit/` vào `src/course-unit/` của đúng commit nguồn rồi chạy Jest. Để chạy thủ công trên Windows, dùng Node 24 và lệnh nhóm trong README-F02-F03 của Thắng, thay thư mục unit bằng bộ trong nhánh này.
-
 ```powershell
 git clone https://github.com/saucelabs/sample-app-web.git $env:TEMP\sample-app-web-f05
 git -C $env:TEMP\sample-app-web-f05 checkout ffc18c02fd8c676509f036844e6d51efe84a2b40
